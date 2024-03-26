@@ -4,8 +4,12 @@
 ![微信截图_20240326100602](https://github.com/andrewyy677/metaExpertPro/assets/111746469/53e7b487-7f9d-4790-ac32-dd3329508d21)
 ### 2. Input file placement
 #### 2.1 DDAraw: DDA raw data files (.d or .mzML format)
+![DDAraw tree](https://github.com/andrewyy677/metaExpertPro/assets/111746469/8fc78253-fc8e-4683-be4e-40a8414532a6)
 #### 2.2 DIAraw: DIA raw data files (.d or .mzML format)
+![DIAraw tree](https://github.com/andrewyy677/metaExpertPro/assets/111746469/e61e61c4-92ed-44c5-88cf-5a7f332554ca)
 #### 2.3 fasta: Reference database files (.fasta format)
+![fasta tree](https://github.com/andrewyy677/metaExpertPro/assets/111746469/829b49a6-22eb-481c-a9c2-a496f388cef1)
 #### 2.4 sampleLable: sample label file for DIA samples (.csv format)
+![sampleLabel tree](https://github.com/andrewyy677/metaExpertPro/assets/111746469/0fe19e3d-fb77-46e7-8cf4-3e9033569221)
 #### 2.5 software: (eggnog databases)
 ![software tree](https://github.com/andrewyy677/metaExpertPro/assets/111746469/b1d729f0-69da-447f-ba98-1b48fd565174)
