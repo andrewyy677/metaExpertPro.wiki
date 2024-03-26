@@ -62,5 +62,6 @@ guomics2017/metaexpertpro:v2.1 sh /metaEx/src/02.Annotation/01.annotation.sh --t
 ```
 ### 4. Results
 The demo Result files have been uploaded to the "demo" folder in the "code" module.
-![results_tree](https://github.com/andrewyy677/metaExpertPro/assets/111746469/c5aaed11-5996-40f9-9e28-632866f03a59)
+![results_tree](https://github.com/andrewyy677/metaExpertPro/assets/111746469/a64c12b2-b888-47ea-9aaa-6711f9b20c64)
+
 
