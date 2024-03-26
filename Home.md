@@ -13,8 +13,10 @@
 ![sampleLabel tree](https://github.com/andrewyy677/metaExpertPro/assets/111746469/0fe19e3d-fb77-46e7-8cf4-3e9033569221)
 #### 2.5 software: (eggnog databases)
 ![software tree](https://github.com/andrewyy677/metaExpertPro/assets/111746469/b1d729f0-69da-447f-ba98-1b48fd565174)
+
 The demo reference database and sample label file have been uploaded to the "demo" folder in the "code" module.
 The DDA and DIA raw data files have been deposited to the ProteomeXchange Consortium via the PRIDE partner repository with the dataset identifier PXD041360.
+
 ### 3. Part 1: run metaExpertPro for DDA-MS-based spectral library generation and DIA-MS-based peptide and protein quantification.
 Run the analysis from the command line:
 
