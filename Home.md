@@ -13,3 +13,23 @@
 ![sampleLabel tree](https://github.com/andrewyy677/metaExpertPro/assets/111746469/0fe19e3d-fb77-46e7-8cf4-3e9033569221)
 #### 2.5 software: (eggnog databases)
 ![software tree](https://github.com/andrewyy677/metaExpertPro/assets/111746469/b1d729f0-69da-447f-ba98-1b48fd565174)
+The demo reference database and sample label file have been uploaded to the "demo" folder in the "code" module.
+The DDA and DIA raw data files have been deposited to the ProteomeXchange Consortium via the PRIDE partner repository with the dataset identifier PXD041360.
+### 3. Part 1: run metaExpertPro for DDA-MS-based spectral library generation and DIA-MS-based peptide and protein quantification.
+Run the analysis from the command line:
+
+```
+total_dir=/path/to/metaEx
+
+sudo docker run -it --rm \
+-u $(id -u):$(id -g) \
+-v $total_dir/DDAraw/:/metaEx/DDAraw/ \
+-v $total_dir/DIAraw/:/metaEx/DIAraw/ \
+-v $total_dir/fasta/:/metaEx/fasta/ \
+-v $total_dir/Results/:/metaEx/Results/ \
+-v /path/to/fragpipe20.0/:/metaEx/software/fragpipe20.0/ \
+guomics2017/metaexpertpro:v2.1 sh /metaEx/src/00.DDAspectrallib/00.DDA.DIA.sh \
+--total_dir /metaEx --project_name demo --fragpipe_switch on --diann_switch on --fasta_name IGC_unique.catalogue_modify_shuffle_humanswiss_contam_irt.fasta --dia_threads 40 \
+--fragpipe_path /metaEx/software/fragpipe20.0 --db_split 20
+```
+
